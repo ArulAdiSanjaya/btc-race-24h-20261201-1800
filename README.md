@@ -20,7 +20,7 @@ The bot is deterministic: a pure function of the bars seen so far — no clock, 
 | Net PnL | **+$37.58** |
 | Trades | 5 |
 | Rejected | 0 |
-| Max drawdown | 1.26% |
+| Max drawdown | 1.43% |
 
 Same rules on the previous 24h race's dev window: +$23.18 (2 trades). Buy-and-hold on the two windows: +$25.26 / −$2.77.
 

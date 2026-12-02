@@ -24,7 +24,7 @@
 // USDC values; the same bars always give the same orders.
 //
 // Dev window (1,440 bars, 2026-12-01 18:00 UTC backwards): net PnL
-// +$37.58, 5 trades, max drawdown 1.26%. The same rules on the previous
+// +$37.58, 5 trades, max drawdown 1.43%. The same rules on the previous
 // 24h race's dev window made +$23.18 (2 trades), so the shape is not
 // fitted to a single leg: it beats buy-and-hold on both windows
 // (+$25.26 / -$2.77) while sitting out the chop.
